@@ -1,6 +1,6 @@
-# title
+# FrozenLake-Q-Learning
 
-##  license
+## license
 
 ## Author
 
