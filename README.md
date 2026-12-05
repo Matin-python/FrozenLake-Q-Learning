@@ -4,6 +4,15 @@ A Reinforcement Learning project implemented in Python using Q-learning to train
 
 The agent learns how to navigate a frozen lake, avoid holes, and reach the goal by interacting with the environment and updating its Q-table through trial and error.
 
+## Overview
+
+Reinforcement Learning (RL) is a branch of Machine Learning in which an agent learns to make decisions by interacting with an environment and receiving rewards or penalties.
+
+In this project, the agent starts with no knowledge of the optimal route. During training, it explores different actions and gradually learns which actions lead to higher expected rewards.
+
+The project demonstrates the fundamentals of tabular Q-learning and the exploration-exploitation trade-off.
+
+
 
 
 
