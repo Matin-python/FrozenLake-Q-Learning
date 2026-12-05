@@ -47,6 +47,15 @@ The environment is slippery by default, meaning the agent may move in a differen
 - **Environment Visualization:** Render the trained agent's behavior using Gym and Pygame.
 
 
+## Technologies Used
+
+- **Python** – Main programming language.
+- **NumPy** – Q-table initialization and numerical operations.
+- **Gym** – Reinforcement Learning environment.
+- **Pygame** – Rendering the FrozenLake environment.
+- **Random** – Random action selection during exploration.
+
+
 
 
 
