@@ -81,6 +81,22 @@ With probability \(\epsilon\), it chooses a random action to explore the environ
 As training progresses, epsilon decreases, allowing the agent to rely more on what it has learned.
 
 
+## Training Parameters
+
+The following parameters are used in the training process:
+
+| Parameter | Value | Description |
+|---|---:|---|
+| Total episodes | 100,000 | Number of training episodes |
+| Learning rate | 0.8 | How quickly Q-values are updated |
+| Maximum steps | 99 | Maximum steps per episode |
+| Discount factor | 0.95 | Importance of future rewards |
+| Initial epsilon | 1.0 | Initial exploration probability |
+| Minimum epsilon | 0.01 | Minimum exploration probability |
+| Epsilon decay rate | 0.01 | Exploration decay rate |
+
+
+
 
 
 
