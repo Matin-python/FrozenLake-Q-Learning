@@ -36,6 +36,18 @@ The agent can move in four directions:
 The environment is slippery by default, meaning the agent may move in a different direction than intended.
 
 
+## Features
+
+- **Q-Table Initialization:** Create a table of state-action values.
+- **Q-Learning:** Update Q-values using rewards and estimated future rewards.
+- **Epsilon-Greedy Strategy:** Balance exploration and exploitation.
+- **Exploration Decay:** Gradually reduce random actions during training.
+- **Reward Tracking:** Record the reward obtained in each episode.
+- **Training Performance:** Calculate the average reward over all training episodes.
+- **Environment Visualization:** Render the trained agent's behavior using Gym and Pygame.
+
+
+
 
 
 
