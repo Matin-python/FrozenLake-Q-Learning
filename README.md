@@ -13,6 +13,29 @@ In this project, the agent starts with no knowledge of the optimal route. During
 The project demonstrates the fundamentals of tabular Q-learning and the exploration-exploitation trade-off.
 
 
+## Environment
+
+The FrozenLake environment consists of a grid with different types of tiles:
+
+| Tile | Description |
+|---|---|
+| `S` | Starting position |
+| `F` | Frozen surface; safe to walk on |
+| `H` | Hole; falling into it ends the episode |
+| `G` | Goal; reaching it gives a reward |
+
+The environment uses a discrete state space and a discrete action space.
+
+The agent can move in four directions:
+
+- Left
+- Down
+- Right
+- Up
+
+The environment is slippery by default, meaning the agent may move in a different direction than intended.
+
+
 
 
 
