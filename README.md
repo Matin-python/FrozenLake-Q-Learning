@@ -2,6 +2,11 @@
 
 ## license
 
+
 ## Author
 
-mohammad reza bakhshandeh
+**Mohammad Reza Bakhshandeh**
+
+Electrical Engineering (Electronics) Graduate
+
+Interested in Python Development, Machine Learning, Computer Vision, Artificial Intelligence, and Data Science.
