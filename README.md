@@ -56,6 +56,30 @@ The environment is slippery by default, meaning the agent may move in a differen
 - **Random** – Random action selection during exploration.
 
 
+## Q-Learning Algorithm
+
+The agent learns by updating its Q-table according to the following equation:
+
+\[
+Q(s,a) \leftarrow Q(s,a) + \alpha
+\left[r + \gamma \max_{a'}Q(s',a') - Q(s,a)\right]
+\]
+
+Where:
+
+- \(Q(s,a)\): Current value of taking action \(a\) in state \(s\).
+- \(\alpha\): Learning rate.
+- \(r\): Reward received after taking the action.
+- \(\gamma\): Discount factor.
+- \(s'\): New state.
+- \(\max_{a'}Q(s',a')\): Maximum estimated future reward.
+
+The agent uses an epsilon-greedy strategy to select actions.
+
+With probability \(\epsilon\), it chooses a random action to explore the environment. Otherwise, it selects the action with the highest Q-value.
+
+As training progresses, epsilon decreases, allowing the agent to rely more on what it has learned.
+
 
 
 
