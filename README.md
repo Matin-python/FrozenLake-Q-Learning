@@ -1,4 +1,12 @@
-# FrozenLake-Q-Learning
+# FrozenLake Q-Learning
+
+A Reinforcement Learning project implemented in Python using Q-learning to train an agent to solve the FrozenLake environment from Gym.
+
+The agent learns how to navigate a frozen lake, avoid holes, and reach the goal by interacting with the environment and updating its Q-table through trial and error.
+
+
+
+
 
 
 ## Contributing
