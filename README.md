@@ -157,6 +157,19 @@ FrozenLake-Q-Learning/
 ```
 
 
+## Requirements
+
+The project uses the following Python libraries:
+
+```text
+gym==0.26.2
+numpy==1.26.4
+pygame==2.6.1
+```
+
+**Note:** This project uses Gym 0.26.2 and NumPy 1.26.4. NumPy is intentionally pinned to a version below 2.0 because older Gym versions and related dependencies may not be compatible with NumPy 2.x. Using NumPy 2.x may cause compatibility issues or errors in this environment.
+
+
 
 
 ## Contributing
