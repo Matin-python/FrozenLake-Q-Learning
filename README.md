@@ -177,6 +177,17 @@ pygame==2.6.1
 - The current implementation focuses on the standard FrozenLake environment.
 
 
+## Future Improvements
+
+Potential improvements include:
+
+- Plotting average rewards during training.
+- Evaluating the agent over multiple test episodes.
+- Calculating the success rate.
+- Saving and loading the trained Q-table.
+- Comparing different learning rates and exploration strategies.
+- Testing the agent on the 8×8 FrozenLake environment.
+- Comparing slippery and non-slippery environments.
 
 
 ## Contributing
