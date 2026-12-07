@@ -145,7 +145,6 @@ sum(rewards) / total_episodes
 The trained agent is then evaluated by selecting the action with the highest Q-value for the current state.
 
 
-
 ## Project Structure
 
 ```text
@@ -168,6 +167,14 @@ pygame==2.6.1
 ```
 
 **Note:** This project uses Gym 0.26.2 and NumPy 1.26.4. NumPy is intentionally pinned to a version below 2.0 because older Gym versions and related dependencies may not be compatible with NumPy 2.x. Using NumPy 2.x may cause compatibility issues or errors in this environment.
+
+
+## Limitations
+
+- The project uses tabular Q-learning, which is suitable for small discrete environments.
+- The Q-table becomes impractical for environments with large or continuous state spaces.
+- The agent's performance depends on training parameters and the environment configuration.
+- The current implementation focuses on the standard FrozenLake environment.
 
 
 
