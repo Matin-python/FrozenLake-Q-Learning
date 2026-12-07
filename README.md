@@ -130,6 +130,19 @@ Run the notebook cells in order.
 The notebook initializes the environment, trains the agent, displays the Q-table, calculates the average reward, and renders the trained agent's behavior.
 
 
+## Results
+
+During training, the agent gradually improves its decision-making by updating the Q-values associated with different states and actions.
+
+The final Q-table contains the learned action values for each state.
+
+The average reward is calculated as:
+
+```python
+sum(rewards) / total_episodes
+```
+
+The trained agent is then evaluated by selecting the action with the highest Q-value for the current state.
 
 
 
