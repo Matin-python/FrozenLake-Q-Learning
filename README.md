@@ -117,6 +117,18 @@ pip install -r requirements.txt
 ```
 
 
+## How to Run
+
+Open the Jupyter Notebook:
+
+```bash
+jupyter notebook FrozenLake-Q-Learning.ipynb
+```
+
+Run the notebook cells in order.
+
+The notebook initializes the environment, trains the agent, displays the Q-table, calculates the average reward, and renders the trained agent's behavior.
+
 
 
 
