@@ -146,6 +146,17 @@ The trained agent is then evaluated by selecting the action with the highest Q-v
 
 
 
+## Project Structure
+
+```text
+FrozenLake-Q-Learning/
+│
+├── FrozenLake-Q-Learning.ipynb
+├── README.md
+└── requirements.txt
+```
+
+
 
 
 ## Contributing
