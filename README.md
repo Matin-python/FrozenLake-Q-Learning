@@ -96,6 +96,27 @@ The following parameters are used in the training process:
 | Epsilon decay rate | 0.01 | Exploration decay rate |
 
 
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Matin-python/FrozenLake-Q-Learning.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd FrozenLake-Q-Learning
+```
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+
 
 
 
