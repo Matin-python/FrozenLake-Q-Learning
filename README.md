@@ -42,12 +42,16 @@ The environment can also be configured to use other Gym environments with discre
 
 ## Features
 
+- **Configurable Environment:** Choose the Gym environment used for training.
 - **Q-Table Initialization:** Create a table of state-action values.
 - **Q-Learning:** Update Q-values using rewards and estimated future rewards.
 - **Epsilon-Greedy Strategy:** Balance exploration and exploitation.
 - **Exploration Decay:** Gradually reduce random actions during training.
-- **Reward Tracking:** Record the reward obtained in each episode.
-- **Training Performance:** Calculate the average reward over all training episodes.
+- **Reward Tracking:** Record the reward obtained in each training episode.
+- **Training Performance Visualization:** Plot average rewards to monitor the agent's learning progress.
+- **Separate Training and Evaluation:** Evaluate the trained agent independently from the training process.
+- **Evaluation Metrics:** Calculate the average reward over multiple evaluation episodes.
+- **Model Saving and Loading:** Save and reuse the trained Q-table without retraining.
 - **Environment Visualization:** Render the trained agent's behavior using Gym and Pygame.
 
 
@@ -57,6 +61,7 @@ The environment can also be configured to use other Gym environments with discre
 - **NumPy** – Q-table initialization and numerical operations.
 - **Gym** – Reinforcement Learning environment.
 - **Pygame** – Rendering the FrozenLake environment.
+- **Matplotlib** – Visualizing training performance.
 - **Random** – Random action selection during exploration.
 
 
@@ -87,7 +92,7 @@ As training progresses, epsilon decreases, allowing the agent to rely more on wh
 
 ## Training Parameters
 
-The following parameters are used in the training process:
+The following parameters are used in the default training configuration:
 
 | Parameter | Value | Description |
 |---|---:|---|
@@ -98,6 +103,7 @@ The following parameters are used in the training process:
 | Initial epsilon | 1.0 | Initial exploration probability |
 | Minimum epsilon | 0.01 | Minimum exploration probability |
 | Epsilon decay rate | 0.01 | Exploration decay rate |
+| Evaluation episodes | 1,000 | Number of episodes used to evaluate the trained agent |
 
 
 ## Installation
@@ -131,7 +137,7 @@ jupyter notebook FrozenLake-Q-Learning.ipynb
 
 Run the notebook cells in order.
 
-The notebook initializes the environment, trains the agent, displays the Q-table, calculates the average reward, and renders the trained agent's behavior.
+The notebook initializes the selected environment, trains the agent, displays the Q-table, visualizes training performance, evaluates the trained agent, and allows the trained Q-table to be saved and loaded.
 
 
 ## Results
