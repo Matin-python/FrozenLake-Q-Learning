@@ -4,6 +4,8 @@ A Reinforcement Learning project implemented in Python using Q-learning to train
 
 The agent learns how to navigate a frozen lake, avoid holes, and reach the goal by interacting with the environment and updating its Q-table through trial and error.
 
+The implementation also supports configuring different Gym environments with discrete state and action spaces.
+
 ## Overview
 
 Reinforcement Learning (RL) is a branch of Machine Learning in which an agent learns to make decisions by interacting with an environment and receiving rewards or penalties.
@@ -15,7 +17,7 @@ The project demonstrates the fundamentals of tabular Q-learning and the explorat
 
 ## Environment
 
-The FrozenLake environment consists of a grid with different types of tiles:
+The default environment is FrozenLake, which consists of a grid with different types of tiles:
 
 | Tile | Description |
 |---|---|
@@ -34,6 +36,8 @@ The agent can move in four directions:
 - Up
 
 The environment is slippery by default, meaning the agent may move in a different direction than intended.
+
+The environment can also be configured to use other Gym environments with discrete observation and action spaces.
 
 
 ## Features
